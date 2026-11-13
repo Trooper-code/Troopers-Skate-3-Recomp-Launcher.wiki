@@ -14,12 +14,16 @@ Built one milestone at a time, all on the **Modding tools** page (hidden unless 
 2. ~~Mod checker and packager, plus drag-and-drop installs~~ (done)
 3. ~~Create mod from changes~~ (done)
 4. ~~Test this mod~~ (done)
-5. **File access log** (in progress): see which game files the game actually reads, to find what to mod.
-6. **Archive browser:** look inside the game's `.big` (EB3) archives.
-7. **Texture packs:** mods that change individual files inside the game's archives.
+5. **File access log** (in progress): see which game files the game actually reads, to find what to mod. Also shows whether the game can read loose files instead of archives.
+6. **Archive browser** (next): look inside the game's `.big` (EB3) archives. The format is fully mapped (see [[Research]]).
+7. **Texture packs:** mods that change individual files inside the game's archives. Rebuilding an archive works; in-game tests on how changed files must be stored are under way.
 
-## Not planned
+## Planned
 
-- **Multiplayer.** Networking is beyond the scope of this launcher. If someone builds multiplayer for the recomp, the launcher will probably add support for their tool.
+- **Support for the 5C8 build** of the recomp: recognise it, handle its versions and updates, and show its extra features.
+
+## Being researched
+
+- **Multiplayer lobby and self-hosted servers.** The game goes online through a Blaze server, so peer-to-peer isn't possible from the launcher. Hosting your own server and a lobby that picks a server for you are being looked into. See [[Research]].
 
 Ideas and requests are welcome in [Issues](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/issues).

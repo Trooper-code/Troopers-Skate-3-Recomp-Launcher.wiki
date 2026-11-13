@@ -33,5 +33,6 @@
 **Project**
 - [[Release History]]
 - [[Roadmap]]
+- [[Research]]
 - [[Contributing]]
 - [[Building from Source]]

@@ -2,9 +2,10 @@
 
 - [x] **Mod loader:** install, enable, disable and order mods from inside the launcher (v3.1.0).
 - [x] **Known-issue warnings** that update without a launcher release (v3.1.1).
-- [x] **`mod.json` format 1, Recompiled+ detection and the Modding tools page** (merged, coming in the next release).
-- [x] **Mod checker, Package as .zip and drag-and-drop installs** (merged, coming in the next release).
-- [x] **Create a mod from changed files** (merged, coming in the next release).
+- [x] **`mod.json` format 1, Recompiled+ detection and the Modding tools page** (v3.1.2).
+- [x] **Mod checker, Package as .zip and drag-and-drop installs** (v3.1.2).
+- [x] **Create a mod from changed files** (v3.1.2).
+- [x] **Test a mod** with a quick, signed-out launch (v3.1.2).
 
 ## In progress: modding tools
 

@@ -1,5 +1,13 @@
 Full notes for each version are on the [Releases page](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases).
 
+## [v3.1.2](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases/tag/v3.1.2) · November 2026
+
+Bug fixes from a full code audit, plus a preview of the new modding tools (off by default).
+
+- **Modding tools** (turn on with **Launcher → Modding tools → Show modding tools**): `mod.json` format 1 with previews, compatibility and dependency warnings, Skate 3 Recompiled+ detection, **Start a new mod**, a mod checker with **Package as .zip**, **Create a mod from changed files**, and **Test mod** (boots straight to gameplay with just that mod, signed out, settings restored afterwards). See [[Making Mods]].
+- **Drag-and-drop installs:** drop `.zip` files or mod folders onto the [[Mods]] page.
+- **Fixes:** installing a recomp update no longer fails because the download was deleted too early; unrecoverable errors are saved to `launcher-crash.log`; restoring settings is refused while Skate 3 is running; game file, driver and Discord checks show errors instead of crashing; broken `.zip` files are no longer kept locked; plus smaller fixes to the mod packager, the Windows GPU dropdown and controller navigation.
+
 ## [v3.1.1](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases/tag/v3.1.1) · November 2026
 
 A patch release from play-testing v3.1.0.
@@ -28,4 +36,4 @@ The first public release (the version number continues from private builds).
 
 ## In development
 
-- **Modding tools** (behind **Launcher → Show modding tools**): `mod.json` format 1 with previews, compatibility and dependency warnings, Skate 3 Recompiled+ detection, **Start a new mod**, a mod checker with **Package as .zip**, **Create a mod from changed files**, **Test mod** (boot straight to gameplay with just one mod, signed out, settings restored afterwards), and drag-and-drop installs on the Mods page. See [[Making Mods]].
+More **modding tools**: a log of which game files the game actually reads, an archive browser for the game's `.big` files, and texture packs. See [[Roadmap]].

@@ -60,7 +60,7 @@ When a mod's target or minimum version doesn't match the install, a required mod
 
 ## The Modding tools page
 
-Turn on **Launcher → Modding tools → Show modding tools** and restart the launcher. A **Modding tools** page appears under Tools. Normal players never see it.
+Added in v3.1.2. Turn on **Launcher → Modding tools → Show modding tools** and restart the launcher. A **Modding tools** page appears under Tools. Normal players never see it.
 
 - **Start a new mod:** type a name and press **Create mod folder**. It creates `mods\<name>\` with a format-1 `mod.json`, an empty `data\` folder and a `README.txt`, then opens the folder in Explorer.
 

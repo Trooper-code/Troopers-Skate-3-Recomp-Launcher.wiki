@@ -6,7 +6,7 @@
 
 > **Unofficial.** Not affiliated with the Skate 3 Recomp developers or EA. The launcher contains **no game files or recomp files**: you need your own copy of the recomp.
 
-**Latest version: [v3.1.1](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases/latest)** · [Download](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases) · [Report a bug](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/issues) · [[Release History]]
+**Latest version: [v3.1.2](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases/latest)** · [Download](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/releases) · [Report a bug](https://github.com/Trooper-code/Troopers-Skate-3-Recomp-Launcher/issues) · [[Release History]]
 
 ## Start here
 

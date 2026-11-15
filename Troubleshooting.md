@@ -11,7 +11,7 @@
 | "Title Update 3 staged" is marked ⚠ | Start the game once with an internet connection; it downloads and installs the update itself. |
 | A mod doesn't show up in-game | Check it's enabled and lower in the list than any mod that replaces the same file, and that it's an Xbox 360 mod. |
 | "Mods need NTFS" | Move the whole Skate 3 Recomp folder to an NTFS drive (most internal drives are). |
-| The launcher edits settings the game ignores | You're probably using a portable install with launcher v3.1.0 or older. Update to v3.1.1, which follows `portable.txt` and the `saves` folder. |
+| The launcher edits settings the game ignores | You're probably using a portable install with launcher v3.1.0 or older. Update to v3.1.1 or newer, which follows `portable.txt` and the `saves` folder. |
 | The benchmark says the game didn't reach gameplay | Make sure the game boots normally first (Game files page), then try the Spawn point route. |
 | Shadows swim or cast in the wrong place | You're on Vulkan with Full-resolution SSAO on or a non-default Static sun shadow resolution. Switch **Graphics API** to **Direct3D 12**. See [Known issues](Warnings-and-Known-Issues#known-recomp-issues). |
 | GPU list says "GPU 0 / 1 / 2" | Neither the Vulkan driver nor a game log could be read. Run the game once with Vulkan so its log lists your GPUs. |
